@@ -11,6 +11,7 @@ import {
 } from 'lucide-react'
 import { useCallback, useEffect, useState } from 'react'
 import { Header } from './components/Header'
+import { ComparisonPanel } from './components/ComparisonPanel'
 import { SubmissionPanel } from './components/SubmissionPanel'
 import { SubmissionResult } from './components/SubmissionResult'
 import { TaskPanel } from './components/TaskPanel'
@@ -347,6 +348,7 @@ function App() {
           canWithdraw={canWithdraw}
           onWithdraw={() => void handleWithdraw()}
         />
+        <ComparisonPanel initialIds={SAMPLE_CLAIM_ID} />
         <section className="reference-band">
           <div className="reference-intro">
             <p className="eyebrow">Terms to payout gate</p>

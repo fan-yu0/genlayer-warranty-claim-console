@@ -1573,3 +1573,10 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+.compare-table-wrap { margin-top: 14px; overflow-x: auto; }
+.compare-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+.compare-table th, .compare-table td { padding: 7px 8px; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
+.compare-table th { color: var(--muted); font-size: 10px; text-transform: uppercase; letter-spacing: .06em; }
+.compare-panel { margin-top: 18px; }
+
