@@ -1,0 +1,27 @@
+{
+  "network": "StudioNet",
+  "contract_address": "0x3eF52b03608BAa86C589f674a8055006c52dA2a5",
+  "explorer": "https://explorer-studio.genlayer.com/address/0x3eF52b03608BAa86C589f674a8055006c52dA2a5",
+  "transactions": {
+    "deploy": "0xd9d65e696f5a6b4127d6921957e56890ce0602481644d732902b707c741cb364",
+    "register_warranty": "0xcb128e986044835b9b085a51c2b74e397861f6d2b268505ea1d198630bc9f9b1",
+    "file_claim": "0x29a359bcde74697468df5390349f32152f90553ef535f870fa8c034abef003ae",
+    "assess": "0xdb3d22c6d600938a70d4eeb0ce8ddb20928e127d9d05f3f6b5c3e796eec9185a"
+  },
+  "sample": {
+    "warranty_id": "warranty-v1",
+    "claim_id": "claim-v1",
+    "claimed_on": "2026-12-15",
+    "required_mask": 15,
+    "coverage": 1500000,
+    "decision": 1,
+    "decision_label": "APPROVED",
+    "present_mask": 31,
+    "missing_mask": 0,
+    "payout_bps": 10000,
+    "consistency": "consistent",
+    "payout_amount": 1500000,
+    "is_claim_approved": true
+  },
+  "notes": "All four transactions are FINALIZED on StudioNet. payout_amount(claim-v1) returns 1500000 and is_claim_approved(claim-v1) returns true after assessment."
+}
