@@ -31,5 +31,5 @@ and keep a portable record without trusting a spreadsheet.
 ## Evidence
 
 - Repository: https://github.com/Fan-Yu0/genlayer-warranty-claim-console
-- Contract: `0x1b977d8A7035A4b021D0f8b1bC2c055C71f64219` (StudioNet)
+- Contract: `0x3eF52b03608BAa86C589f674a8055006c52dA2a5` (StudioNet)
 - Frontend tests: 22 passed (`npm test`), lint + build pass (`npm run check`).
